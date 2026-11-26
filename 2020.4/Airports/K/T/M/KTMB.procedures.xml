@@ -4438,10 +4438,10 @@
 		</Star>
 		<Approach Name="ILS09R">
 			<App_Waypoint>
-				<Name>CFDXW</Name><!-- IF -->
+				<Name>HAXAM</Name><!-- IF -->
 				<Type>Normal</Type>
-				<Latitude>25.63451944</Latitude>
-				<Longitude>-80.63488611</Longitude>
+				<Latitude>25.63443889</Latitude>
+				<Longitude>-80.63672778</Longitude>
 				<Speed>0</Speed>
 				<Altitude>02000</Altitude>
 				<AltitudeCons>01500</AltitudeCons>
@@ -4453,7 +4453,7 @@
 				<Name>LAYDN</Name><!-- CF -->
 				<Type>Normal</Type>
 				<Latitude>25.63933056</Latitude>
-				<Longitude>-80.52439722</Longitude>
+				<Longitude>-80.52440556</Longitude>
 				<Speed>0</Speed>
 				<Altitude>01500</Altitude>
 				<AltitudeCons>01500</AltitudeCons>
@@ -4474,12 +4474,12 @@
 				<Sp_Turn>Auto</Sp_Turn>
 			</App_Waypoint>
 			<App_Waypoint>
-				<Name>(02000)</Name><!-- CA -->
+				<Name>(02100)</Name><!-- CA -->
 				<Type>ConstHdgtoAlt</Type>
 				<Latitude>0</Latitude>
 				<Longitude>0</Longitude>
 				<Speed>0</Speed>
-				<Altitude>02000</Altitude>
+				<Altitude>02100</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
@@ -4507,7 +4507,7 @@
 				<Latitude>25.66239167</Latitude>
 				<Longitude>-80.13879722</Longitude>
 				<Speed>0</Speed>
-				<Altitude>02000</Altitude>
+				<Altitude>02100</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-over</Flytype>
@@ -4519,7 +4519,7 @@
 				<Latitude>25.66239167</Latitude>
 				<Longitude>-80.13879722</Longitude>
 				<Speed>0</Speed>
-				<Altitude>02000</Altitude>
+				<Altitude>02100</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
@@ -4529,6 +4529,48 @@
 				<Hld_Rad_or_Inbd>Inbd</Hld_Rad_or_Inbd>
 				<Hld_Turn>Right</Hld_Turn>
 			</App_Waypoint>
+			<App_Transition Name="DHP">
+				<AppTr_Waypoint>
+					<Name>DHP</Name><!-- IF -->
+					<Type>Normal</Type>
+					<Latitude>25.79996389</Latitude>
+					<Longitude>-80.34903611</Longitude>
+					<Speed>0</Speed>
+					<Altitude>0</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>at</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+				<AppTr_Waypoint>
+					<Name>HAXAM</Name><!-- TF -->
+					<Type>Normal</Type>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
+					<Speed>0</Speed>
+					<Altitude>02000</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>above</AltitudeRestriction>
+					<Flytype>Fly-over</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+				<AppTr_Waypoint>
+					<Name>HAXAM</Name><!-- HF -->
+					<Type>Hold</Type>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
+					<Speed>0</Speed>
+					<Altitude>02000</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>above</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Hld_Rad_value>93.3</Hld_Rad_value>
+					<Hld_Time_or_Dist>Time</Hld_Time_or_Dist>
+					<Hld_td_value>1.0</Hld_td_value>
+					<Hld_Rad_or_Inbd>Inbd</Hld_Rad_or_Inbd>
+					<Hld_Turn>Left</Hld_Turn>
+				</AppTr_Waypoint>
+			</App_Transition>
 			<App_Transition Name="VKZ">
 				<AppTr_Waypoint>
 					<Name>VKZ</Name><!-- IF -->
@@ -4543,37 +4585,41 @@
 					<Sp_Turn>Auto</Sp_Turn>
 				</AppTr_Waypoint>
 				<AppTr_Waypoint>
-					<Name>LAYDN</Name><!-- TF -->
+					<Name>HAXAM</Name><!-- TF -->
 					<Type>Normal</Type>
-					<Latitude>25.63933056</Latitude>
-					<Longitude>-80.52439722</Longitude>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
 					<Speed>0</Speed>
-					<Altitude>02500</Altitude>
+					<Altitude>02100</Altitude>
 					<AltitudeCons>0</AltitudeCons>
 					<AltitudeRestriction>above</AltitudeRestriction>
-					<Flytype>Fly-by</Flytype>
+					<Flytype>Fly-over</Flytype>
 					<Sp_Turn>Auto</Sp_Turn>
 				</AppTr_Waypoint>
 				<AppTr_Waypoint>
-					<Name>LAYDN</Name><!-- PI -->
-					<Type>Normal</Type>
-					<Latitude>25.63933056</Latitude>
-					<Longitude>-80.52439722</Longitude>
+					<Name>HAXAM</Name><!-- HF -->
+					<Type>Hold</Type>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
 					<Speed>0</Speed>
 					<Altitude>02000</Altitude>
 					<AltitudeCons>0</AltitudeCons>
 					<AltitudeRestriction>above</AltitudeRestriction>
 					<Flytype>Fly-by</Flytype>
-					<Sp_Turn>Left</Sp_Turn>
+					<Hld_Rad_value>93.3</Hld_Rad_value>
+					<Hld_Time_or_Dist>Time</Hld_Time_or_Dist>
+					<Hld_td_value>1.0</Hld_td_value>
+					<Hld_Rad_or_Inbd>Inbd</Hld_Rad_or_Inbd>
+					<Hld_Turn>Left</Hld_Turn>
 				</AppTr_Waypoint>
 			</App_Transition>
 		</Approach>
 		<Approach Name="VDM09R">
 			<App_Waypoint>
-				<Name>CFDXW</Name><!-- IF -->
+				<Name>HAXAM</Name><!-- IF -->
 				<Type>Normal</Type>
-				<Latitude>25.63451944</Latitude>
-				<Longitude>-80.63488611</Longitude>
+				<Latitude>25.63443889</Latitude>
+				<Longitude>-80.63672778</Longitude>
 				<Speed>0</Speed>
 				<Altitude>02000</Altitude>
 				<AltitudeCons>0</AltitudeCons>
@@ -4585,7 +4631,7 @@
 				<Name>LAYDN</Name><!-- CF -->
 				<Type>Normal</Type>
 				<Latitude>25.63933056</Latitude>
-				<Longitude>-80.52439722</Longitude>
+				<Longitude>-80.52440556</Longitude>
 				<Speed>0</Speed>
 				<Altitude>01500</Altitude>
 				<AltitudeCons>0</AltitudeCons>
@@ -4606,12 +4652,12 @@
 				<Sp_Turn>Auto</Sp_Turn>
 			</App_Waypoint>
 			<App_Waypoint>
-				<Name>(02000)</Name><!-- CA -->
+				<Name>(02100)</Name><!-- CA -->
 				<Type>ConstHdgtoAlt</Type>
 				<Latitude>0</Latitude>
 				<Longitude>0</Longitude>
 				<Speed>0</Speed>
-				<Altitude>02000</Altitude>
+				<Altitude>02100</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
@@ -4639,7 +4685,7 @@
 				<Latitude>25.66239167</Latitude>
 				<Longitude>-80.13879722</Longitude>
 				<Speed>0</Speed>
-				<Altitude>02000</Altitude>
+				<Altitude>02100</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-over</Flytype>
@@ -4651,7 +4697,7 @@
 				<Latitude>25.66239167</Latitude>
 				<Longitude>-80.13879722</Longitude>
 				<Speed>0</Speed>
-				<Altitude>02000</Altitude>
+				<Altitude>02100</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
@@ -4661,6 +4707,48 @@
 				<Hld_Rad_or_Inbd>Inbd</Hld_Rad_or_Inbd>
 				<Hld_Turn>Right</Hld_Turn>
 			</App_Waypoint>
+			<App_Transition Name="DHP">
+				<AppTr_Waypoint>
+					<Name>DHP</Name><!-- IF -->
+					<Type>Normal</Type>
+					<Latitude>25.79996389</Latitude>
+					<Longitude>-80.34903611</Longitude>
+					<Speed>0</Speed>
+					<Altitude>0</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>at</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+				<AppTr_Waypoint>
+					<Name>HAXAM</Name><!-- TF -->
+					<Type>Normal</Type>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
+					<Speed>0</Speed>
+					<Altitude>02000</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>above</AltitudeRestriction>
+					<Flytype>Fly-over</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+				<AppTr_Waypoint>
+					<Name>HAXAM</Name><!-- HF -->
+					<Type>Hold</Type>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
+					<Speed>0</Speed>
+					<Altitude>02000</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>above</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Hld_Rad_value>93.3</Hld_Rad_value>
+					<Hld_Time_or_Dist>Time</Hld_Time_or_Dist>
+					<Hld_td_value>1.0</Hld_td_value>
+					<Hld_Rad_or_Inbd>Inbd</Hld_Rad_or_Inbd>
+					<Hld_Turn>Left</Hld_Turn>
+				</AppTr_Waypoint>
+			</App_Transition>
 			<App_Transition Name="VKZ">
 				<AppTr_Waypoint>
 					<Name>VKZ</Name><!-- IF -->
@@ -4675,28 +4763,32 @@
 					<Sp_Turn>Auto</Sp_Turn>
 				</AppTr_Waypoint>
 				<AppTr_Waypoint>
-					<Name>LAYDN</Name><!-- TF -->
+					<Name>HAXAM</Name><!-- TF -->
 					<Type>Normal</Type>
-					<Latitude>25.63933056</Latitude>
-					<Longitude>-80.52439722</Longitude>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
 					<Speed>0</Speed>
-					<Altitude>02500</Altitude>
+					<Altitude>02100</Altitude>
 					<AltitudeCons>0</AltitudeCons>
 					<AltitudeRestriction>above</AltitudeRestriction>
-					<Flytype>Fly-by</Flytype>
+					<Flytype>Fly-over</Flytype>
 					<Sp_Turn>Auto</Sp_Turn>
 				</AppTr_Waypoint>
 				<AppTr_Waypoint>
-					<Name>LAYDN</Name><!-- PI -->
-					<Type>Normal</Type>
-					<Latitude>25.63933056</Latitude>
-					<Longitude>-80.52439722</Longitude>
+					<Name>HAXAM</Name><!-- HF -->
+					<Type>Hold</Type>
+					<Latitude>25.63443889</Latitude>
+					<Longitude>-80.63672778</Longitude>
 					<Speed>0</Speed>
 					<Altitude>02000</Altitude>
 					<AltitudeCons>0</AltitudeCons>
 					<AltitudeRestriction>above</AltitudeRestriction>
 					<Flytype>Fly-by</Flytype>
-					<Sp_Turn>Left</Sp_Turn>
+					<Hld_Rad_value>93.3</Hld_Rad_value>
+					<Hld_Time_or_Dist>Time</Hld_Time_or_Dist>
+					<Hld_td_value>1.0</Hld_td_value>
+					<Hld_Rad_or_Inbd>Inbd</Hld_Rad_or_Inbd>
+					<Hld_Turn>Left</Hld_Turn>
 				</AppTr_Waypoint>
 			</App_Transition>
 		</Approach>
@@ -4716,8 +4808,8 @@
 			<App_Waypoint>
 				<Name>HASDU</Name><!-- TF -->
 				<Type>Normal</Type>
-				<Latitude>25.64910278</Latitude>
-				<Longitude>-80.52249444</Longitude>
+				<Latitude>25.64906389</Latitude>
+				<Longitude>-80.52337500</Longitude>
 				<Speed>0</Speed>
 				<Altitude>01500</Altitude>
 				<AltitudeCons>0</AltitudeCons>
@@ -4728,11 +4820,11 @@
 			<App_Waypoint>
 				<Name>JOGNO</Name><!-- TF -->
 				<Type>Normal</Type>
-				<Latitude>25.65153611</Latitude>
-				<Longitude>-80.46587778</Longitude>
+				<Latitude>25.65154444</Latitude>
+				<Longitude>-80.46566667</Longitude>
 				<Speed>0</Speed>
 				<Altitude>00500</Altitude>
-				<AltitudeCons>00505</AltitudeCons>
+				<AltitudeCons>00503</AltitudeCons>
 				<AltitudeRestriction>between</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
 				<Sp_Turn>Auto</Sp_Turn>
@@ -4743,7 +4835,7 @@
 				<Latitude>25.65263611</Latitude>
 				<Longitude>-80.44008333</Longitude>
 				<Speed>0</Speed>
-				<Altitude>00058</Altitude>
+				<Altitude>00060</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>at</AltitudeRestriction>
 				<Flytype>Fly-over</Flytype>
@@ -4846,34 +4938,6 @@
 					<Flytype>Fly-by</Flytype>
 					<Sp_Turn>Auto</Sp_Turn>
 				</AppTr_Waypoint>
-				<AppTr_Waypoint>
-					<Name>JULED</Name><!-- TF -->
-					<Type>Normal</Type>
-					<Latitude>25.64421389</Latitude>
-					<Longitude>-80.63481111</Longitude>
-					<Speed>0</Speed>
-					<Altitude>02300</Altitude>
-					<AltitudeCons>0</AltitudeCons>
-					<AltitudeRestriction>above</AltitudeRestriction>
-					<Flytype>Fly-over</Flytype>
-					<Sp_Turn>Auto</Sp_Turn>
-				</AppTr_Waypoint>
-				<AppTr_Waypoint>
-					<Name>JULED</Name><!-- HF -->
-					<Type>Hold</Type>
-					<Latitude>25.64421389</Latitude>
-					<Longitude>-80.63481111</Longitude>
-					<Speed>0</Speed>
-					<Altitude>02000</Altitude>
-					<AltitudeCons>0</AltitudeCons>
-					<AltitudeRestriction>above</AltitudeRestriction>
-					<Flytype>Fly-by</Flytype>
-					<Hld_Rad_value>93.2</Hld_Rad_value>
-					<Hld_Time_or_Dist>Dist</Hld_Time_or_Dist>
-					<Hld_td_value>4.0</Hld_td_value>
-					<Hld_Rad_or_Inbd>Inbd</Hld_Rad_or_Inbd>
-					<Hld_Turn>Left</Hld_Turn>
-				</AppTr_Waypoint>
 			</App_Transition>
 			<App_Transition Name="VKZ">
 				<AppTr_Waypoint>
@@ -4935,7 +4999,7 @@
 				<Name>LAYDN</Name><!-- TF -->
 				<Type>Normal</Type>
 				<Latitude>25.63933056</Latitude>
-				<Longitude>-80.52439722</Longitude>
+				<Longitude>-80.52440556</Longitude>
 				<Speed>0</Speed>
 				<Altitude>01500</Altitude>
 				<AltitudeCons>0</AltitudeCons>
@@ -5112,8 +5176,8 @@
 			<App_Waypoint>
 				<Name>ZAGUN</Name><!-- TF -->
 				<Type>Normal</Type>
-				<Latitude>25.64840000</Latitude>
-				<Longitude>-80.31054722</Longitude>
+				<Latitude>25.64839167</Latitude>
+				<Longitude>-80.31069444</Longitude>
 				<Speed>0</Speed>
 				<Altitude>02000</Altitude>
 				<AltitudeCons>0</AltitudeCons>
@@ -5124,11 +5188,11 @@
 			<App_Waypoint>
 				<Name>JINGI</Name><!-- TF -->
 				<Type>Normal</Type>
-				<Latitude>25.64500000</Latitude>
-				<Longitude>-80.39158611</Longitude>
+				<Latitude>25.64494722</Latitude>
+				<Longitude>-80.39284722</Longitude>
 				<Speed>0</Speed>
 				<Altitude>00580</Altitude>
-				<AltitudeCons>00599</AltitudeCons>
+				<AltitudeCons>00580</AltitudeCons>
 				<AltitudeRestriction>between</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
 				<Sp_Turn>Auto</Sp_Turn>
@@ -5139,7 +5203,7 @@
 				<Latitude>25.64367500</Latitude>
 				<Longitude>-80.42290556</Longitude>
 				<Speed>0</Speed>
-				<Altitude>00058</Altitude>
+				<Altitude>00060</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>at</AltitudeRestriction>
 				<Flytype>Fly-over</Flytype>
@@ -5156,7 +5220,7 @@
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
 				<Hdg_Crs>0</Hdg_Crs>
-				<Hdg_Crs_value>273.3</Hdg_Crs_value>
+				<Hdg_Crs_value>273.4</Hdg_Crs_value>
 				<Sp_Turn>Auto</Sp_Turn>
 			</App_Waypoint>
 			<App_Waypoint>
@@ -5201,6 +5265,32 @@
 					<Sp_Turn>Auto</Sp_Turn>
 				</AppTr_Waypoint>
 			</App_Transition>
+			<App_Transition Name="SUFSD">
+				<AppTr_Waypoint>
+					<Name>SUFSD</Name><!-- IF -->
+					<Type>Normal</Type>
+					<Latitude>25.81703056</Latitude>
+					<Longitude>-80.13098611</Longitude>
+					<Speed>0</Speed>
+					<Altitude>06000</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>above</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+				<AppTr_Waypoint>
+					<Name>DECOO</Name><!-- TF -->
+					<Type>Normal</Type>
+					<Latitude>25.71056389</Latitude>
+					<Longitude>-80.14770556</Longitude>
+					<Speed>0</Speed>
+					<Altitude>04000</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>at</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+			</App_Transition>
 		</Approach>
 		<Approach Name="RNV27R">
 			<App_Waypoint>
@@ -5218,8 +5308,8 @@
 			<App_Waypoint>
 				<Name>FITOL</Name><!-- TF -->
 				<Type>Normal</Type>
-				<Latitude>25.65792778</Latitude>
-				<Longitude>-80.31438889</Longitude>
+				<Latitude>25.65800278</Latitude>
+				<Longitude>-80.31254444</Longitude>
 				<Speed>0</Speed>
 				<Altitude>02000</Altitude>
 				<AltitudeCons>0</AltitudeCons>
@@ -5230,11 +5320,11 @@
 			<App_Waypoint>
 				<Name>ELJOM</Name><!-- TF -->
 				<Type>Normal</Type>
-				<Latitude>25.65437222</Latitude>
-				<Longitude>-80.39912222</Longitude>
+				<Latitude>25.65441111</Latitude>
+				<Longitude>-80.39817222</Longitude>
 				<Speed>0</Speed>
-				<Altitude>00500</Altitude>
-				<AltitudeCons>00505</AltitudeCons>
+				<Altitude>00520</Altitude>
+				<AltitudeCons>00520</AltitudeCons>
 				<AltitudeRestriction>between</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
 				<Sp_Turn>Auto</Sp_Turn>
@@ -5252,12 +5342,12 @@
 				<Sp_Turn>Auto</Sp_Turn>
 			</App_Waypoint>
 			<App_Waypoint>
-				<Name>(00258)</Name><!-- CA -->
+				<Name>(00208)</Name><!-- CA -->
 				<Type>ConstHdgtoAlt</Type>
 				<Latitude>0</Latitude>
 				<Longitude>0</Longitude>
 				<Speed>0</Speed>
-				<Altitude>00258</Altitude>
+				<Altitude>00208</Altitude>
 				<AltitudeCons>0</AltitudeCons>
 				<AltitudeRestriction>above</AltitudeRestriction>
 				<Flytype>Fly-by</Flytype>
@@ -5301,6 +5391,32 @@
 					<Longitude>-80.13879722</Longitude>
 					<Speed>0</Speed>
 					<Altitude>0</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>at</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+			</App_Transition>
+			<App_Transition Name="SUFSD">
+				<AppTr_Waypoint>
+					<Name>SUFSD</Name><!-- IF -->
+					<Type>Normal</Type>
+					<Latitude>25.81703056</Latitude>
+					<Longitude>-80.13098611</Longitude>
+					<Speed>0</Speed>
+					<Altitude>06000</Altitude>
+					<AltitudeCons>0</AltitudeCons>
+					<AltitudeRestriction>above</AltitudeRestriction>
+					<Flytype>Fly-by</Flytype>
+					<Sp_Turn>Auto</Sp_Turn>
+				</AppTr_Waypoint>
+				<AppTr_Waypoint>
+					<Name>DECOO</Name><!-- TF -->
+					<Type>Normal</Type>
+					<Latitude>25.71056389</Latitude>
+					<Longitude>-80.14770556</Longitude>
+					<Speed>0</Speed>
+					<Altitude>04000</Altitude>
 					<AltitudeCons>0</AltitudeCons>
 					<AltitudeRestriction>at</AltitudeRestriction>
 					<Flytype>Fly-by</Flytype>
